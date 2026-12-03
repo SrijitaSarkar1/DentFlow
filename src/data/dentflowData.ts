@@ -300,42 +300,6 @@ export const CLINIC_BENEFITS = [
   },
 ];
 
-export const TESTIMONIALS = [
-  {
-    name: 'Dr. Priya Sharma',
-    role: 'Clinical Director',
-    clinic: 'SmileCraft Dental Studio, Bengaluru',
-    image: '/src/assets/images/doctor_ananya_sharma_1796310396311.jpg',
-    initials: 'PS',
-    before: 'Before DentFlow, evening WhatsApp leads waited until 10 AM the next day—and half never replied.',
-    outcome: '+38% booked aligner consultations in 60 days',
-    quote:
-      'DentFlow answers patient questions in seconds while our front desk is with walk-ins. Our consultation bookings jumped within the first month without adding any extra staff.',
-  },
-  {
-    name: 'Dr. Rohan Deshmukh',
-    role: 'Founder & Implantologist',
-    clinic: 'PearlCare Dental Clinic, Pune',
-    image: '/src/assets/images/doctor_rohan_deshmukh_1796310396230.jpg',
-    initials: 'RD',
-    before: 'Our coordinator spent two hours daily calling patients for next-day confirmations and still had 4–5 no-shows weekly.',
-    outcome: '68% reduction in appointment no-shows',
-    quote:
-      'Automated 24-hour and 2-hour WhatsApp reminders transformed our schedule reliability. Patients actually confirm or reschedule in one tap, keeping our chairs full.',
-  },
-  {
-    name: 'Dr. Meera Krishnan',
-    role: 'Lead Orthodontist',
-    clinic: 'Align & Bright Dental, Chennai',
-    image: '/src/assets/images/doctor_meera_krishnan_1796310397224.jpg',
-    initials: 'MK',
-    before: 'We ran local ads for implants and braces, but follow-ups slipped through spreadsheets whenever the clinic got busy.',
-    outcome: '22 recovered patient bookings per month',
-    quote:
-      'The automated 3-day follow-up sequence pays for DentFlow many times over. Leads that used to go quiet after asking about pricing now consistently book their scan.',
-  },
-];
-
 export interface PricingTier {
   id: 'starter' | 'pro';
   name: string;

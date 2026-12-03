@@ -54,6 +54,21 @@ export function DemoModal({ isOpen, initialPlan, onClose }: DemoModalProps) {
       return;
     }
 
+    const message = [
+      'Hi, I would like to book a DentFlow demo.',
+      `Name: ${doctorName.trim()}`,
+      `Clinic: ${clinicName.trim()}`,
+      `Phone: ${phone.trim()}`,
+      `Email: ${email.trim()}`,
+      `Plan: ${plan}`,
+    ].join('\n');
+
+    window.open(
+      'https://wa.me/919465529713?text=' + encodeURIComponent(message),
+      '_blank',
+      'noopener'
+    );
+
     setSubmitted(true);
   };
 
@@ -96,12 +111,11 @@ export function DemoModal({ isOpen, initialPlan, onClose }: DemoModalProps) {
               id="demo-modal-title"
               className="mt-4 font-display text-xl font-bold text-slate-900"
             >
-              Demo Request Confirmed
+              Almost done: send the WhatsApp message
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              Thank you, <span className="font-semibold text-slate-900">{doctorName}</span>. Our onboarding specialist will message{' '}
-              <span className="font-mono text-slate-900">{phone}</span> on WhatsApp shortly to confirm your 15-minute DentFlow walkthrough for{' '}
-              <span className="font-semibold text-slate-900">{clinicName}</span> ({plan} plan).
+              WhatsApp should have opened with your request for{' '}
+              <span className="font-semibold text-slate-900">{clinicName}</span>. Press send there, and we will reply to confirm a demo time.
             </p>
             <button
               type="button"

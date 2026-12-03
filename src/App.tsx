@@ -77,6 +77,9 @@ export default function App() {
             {/* Hero Visual: Interactive Dashboard Mockup */}
             <div className="mt-12 sm:mt-14">
               <HeroDashboard />
+              <p className="mt-3 text-center text-xs text-slate-500">
+                Sample data for illustration
+              </p>
             </div>
           </div>
         </section>
