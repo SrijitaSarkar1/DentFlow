@@ -1,0 +1,8 @@
+{
+  "name": "Remix DentFlow",
+  "description": "DentFlow helps dental clinics automate WhatsApp follow-ups, appointment reminders, and patient inquiry management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
