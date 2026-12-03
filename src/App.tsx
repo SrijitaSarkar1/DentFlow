@@ -39,7 +39,7 @@ export default function App() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <p className="text-xs font-semibold tracking-wide text-blue-600">
-                WhatsApp Automation for Dental Clinics
+                More Inquiries, More Smiles
               </p>
 
               <h1 className="mt-4 font-display text-[clamp(2.25rem,4.5vw,3.75rem)] font-bold leading-[1.08] tracking-tight text-slate-950 text-balance">
