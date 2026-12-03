@@ -56,7 +56,7 @@ export const DASHBOARD_METRICS: Record<'week' | 'month', DashboardSnapshot> = {
 export const PATIENT_INQUIRIES: PatientInquiry[] = [
   {
     id: 'inq-1',
-    patientName: 'Aarav Mehta',
+    patientName: 'Patient 1',
     phoneMasked: '+91 98*** 41209',
     treatment: 'Clear Aligners Consultation',
     source: 'Google Search · WhatsApp',
@@ -74,7 +74,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
       },
       {
         sender: 'dentflow',
-        text: 'Hello Aarav! Clear aligner plans at SmileCraft start from ₹48,000 with 0% EMI options. Would you like a 15-min digital scan consultation with Dr. Priya tomorrow at 11:30 AM or 4:00 PM?',
+        text: 'Hello! Clear aligner plans at SmileCraft start from ₹48,000 with 0% EMI options. Would you like a 15-min digital scan consultation with Dr. Priya tomorrow at 11:30 AM or 4:00 PM?',
         time: '10:14 AM',
       },
       {
@@ -91,7 +91,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
   },
   {
     id: 'inq-2',
-    patientName: 'Neha Kulkarni',
+    patientName: 'Patient 2',
     phoneMasked: '+91 97*** 88310',
     treatment: 'Single-Sitting Root Canal',
     source: 'Instagram Ad · WhatsApp',
@@ -108,7 +108,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
       },
       {
         sender: 'dentflow',
-        text: 'Hi Neha, yes — we offer single-sitting rotary endodontics under local anaesthesia so the procedure is comfortable. Our morning emergency slot opens at 9:30 AM. Should I reserve it for you?',
+        text: 'Hi there, yes — we offer single-sitting rotary endodontics under local anaesthesia so the procedure is comfortable. Our morning emergency slot opens at 9:30 AM. Should I reserve it for you?',
         time: '9:42 PM',
       },
       {
@@ -120,7 +120,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
   },
   {
     id: 'inq-3',
-    patientName: 'Vikram Singhania',
+    patientName: 'Patient 3',
     phoneMasked: '+91 99*** 20451',
     treatment: 'Dental Implant Assessment',
     source: 'Website Widget · WhatsApp',
@@ -137,14 +137,14 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
       },
       {
         sender: 'dentflow',
-        text: 'Hi Vikram! Our titanium implant consultations include a CBCT scan review and transparent treatment plan. Most patients resume normal meals within 48 hours. Which day this week works for an evaluation?',
+        text: 'Hello! Our titanium implant consultations include a CBCT scan review and transparent treatment plan. Most patients resume normal meals within 48 hours. Which day this week works for an evaluation?',
         time: '11:02 AM',
       },
     ],
   },
   {
     id: 'inq-4',
-    patientName: 'Sanya Kapoor',
+    patientName: 'Patient 4',
     phoneMasked: '+91 96*** 71904',
     treatment: 'Teeth Whitening & Scaling',
     source: 'Referral · WhatsApp',
@@ -162,7 +162,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
       },
       {
         sender: 'dentflow',
-        text: 'Hi Sanya! In-clinic whitening takes 45 minutes with zero sensitivity gel. We have Thursday at 5:15 PM or Friday at 12:00 PM available. Which do you prefer?',
+        text: 'Hello! In-clinic whitening takes 45 minutes with zero sensitivity gel. We have Thursday at 5:15 PM or Friday at 12:00 PM available. Which do you prefer?',
         time: '4:18 PM',
       },
       {
@@ -337,7 +337,7 @@ export const TESTIMONIALS = [
 ];
 
 export interface PricingTier {
-  id: 'starter' | 'pro' | 'custom';
+  id: 'starter' | 'pro';
   name: string;
   audience: string;
   price: string;
@@ -381,22 +381,6 @@ export const PRICING_TIERS: PricingTier[] = [
       'Full Lead Tracking & Conversion Dashboard',
       'Custom treatment flows (Implants, Aligners, RCT)',
       'Priority WhatsApp onboarding support',
-    ],
-  },
-  {
-    id: 'custom',
-    name: 'Custom',
-    audience: 'For multi-branch dental chains',
-    price: 'Contact Us',
-    period: '',
-    description: 'Tailored automation, multi-location routing, and custom practice management integrations.',
-    ctaLabel: 'Contact Sales',
-    features: [
-      'Multiple clinic branches & unified reporting',
-      'Dedicated Official WhatsApp Business API setup',
-      'Custom PMS / calendar integration workflows',
-      'Role-based access for front-desk & doctors',
-      'Dedicated onboarding & account manager',
     ],
   },
 ];

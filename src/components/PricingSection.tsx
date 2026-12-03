@@ -21,7 +21,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3 items-stretch">
+        <div className="mt-12 grid max-w-4xl grid-cols-1 gap-6 md:grid-cols-2 items-stretch">
           {PRICING_TIERS.map((tier) => {
             const isHighlighted = Boolean(tier.highlighted);
             return (

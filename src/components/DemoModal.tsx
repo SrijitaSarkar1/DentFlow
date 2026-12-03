@@ -188,7 +188,6 @@ export function DemoModal({ isOpen, initialPlan, onClose }: DemoModalProps) {
                   >
                     <option value="Starter">Starter (₹999/mo)</option>
                     <option value="Pro">Pro (₹2,999/mo)</option>
-                    <option value="Custom">Custom (Multi-Branch)</option>
                   </select>
                 </div>
               </div>
